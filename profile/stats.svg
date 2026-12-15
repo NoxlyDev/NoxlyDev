@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">NoxlyDev&#39;s GitHub Stats, Rank: B</title>
-        <desc id="descId">Total Stars Earned: 16, Total Commits  : 3273, Total PRs: 44, Total Issues: 66, Contributed to (last year): 17</desc>
+        <desc id="descId">Total Stars Earned: 16, Total Commits  : 3276, Total PRs: 44, Total Issues: 66, Contributed to (last year): 17</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 140.20717383789506;
+        stroke-dashoffset: 140.1981723835623;
       }
     }
   
